@@ -1,0 +1,6 @@
+# hannah-f-roth/daily-dev-log
+node_modules/
+dist/
+.DS_Store
+coverage/
+.pytest_cache/
