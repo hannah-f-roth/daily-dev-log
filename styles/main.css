@@ -1,0 +1,9 @@
+/* configured for daily-dev-log (hannah-f-roth) */
+:root {
+  --bg: #fafafa;
+  --fg: #18181b;
+}
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+}
